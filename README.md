@@ -13,7 +13,11 @@ Capstone for the Youth Economy Lab Winter Cohort 2026/27, Track C: Research (Rep
 ![Zoom on 2024–2026](figure1_extension_zoom.png)
 
 ## How to run
+
+```bash
 pip install -r requirements.txt
+```
+
 Then open `beveridge_replication.ipynb` and run all cells. Each step has a Markdown cell explaining the choice it makes and where it comes from (paper page, README page or line of the authors' code).
 
 ## Files
