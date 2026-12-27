@@ -1,0 +1,12 @@
+# macOS / editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+
+# Excel temp files
+~$*.xlsx
+
+# Not used in the final replication
+PNZhangJME2021.xlsx
+figure1_extension.png

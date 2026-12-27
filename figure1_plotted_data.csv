@@ -1,0 +1,814 @@
+date,V,UNRATE,source,period
+1959-01-01,2.3547,5.988,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-02-01,2.5124,5.8611,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-03-01,2.6439,5.5841,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-04-01,2.7797,5.2254,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-05-01,2.7862,5.1028,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-06-01,2.9286,5.0221,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-07-01,3.0633,5.1474,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-08-01,2.922,5.2432,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-09-01,2.9901,5.5073,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-10-01,2.9055,5.6814,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-11-01,2.9177,5.841,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1959-12-01,2.8982,5.2947,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-01-01,2.972,5.242,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-02-01,2.9726,4.8282,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-03-01,2.8503,5.4474,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-04-01,2.7301,5.2027,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-05-01,2.7283,5.126,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-06-01,2.6448,5.3851,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-07-01,2.5803,5.5,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-08-01,2.5052,5.65,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-09-01,2.4228,5.5366,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-10-01,2.289,6.0844,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-11-01,2.271,6.1472,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1960-12-01,2.1304,6.5587,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-01-01,2.1288,6.6305,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-02-01,2.1296,6.8617,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-03-01,2.1211,6.8639,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-04-01,2.1343,6.9634,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-05-01,2.2706,7.1013,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-06-01,2.2569,6.8921,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-07-01,2.3387,6.9865,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-08-01,2.4097,6.6379,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-09-01,2.4918,6.6594,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-10-01,2.6239,6.4873,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-11-01,2.6992,6.1029,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1961-12-01,2.7107,5.9606,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-01-01,2.8489,5.8143,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-02-01,2.769,5.4979,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-03-01,2.7688,5.5685,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-04-01,2.7741,5.5579,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-05-01,2.8342,5.4755,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-06-01,2.7648,5.4514,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-07-01,2.7732,5.4323,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-08-01,2.6762,5.6536,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-09-01,2.6697,5.5669,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-10-01,2.6081,5.3626,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-11-01,2.6098,5.6779,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1962-12-01,2.6105,5.5142,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-01-01,2.67,5.7263,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-02-01,2.6657,5.9471,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-03-01,2.6597,5.7012,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-04-01,2.6495,5.6557,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-05-01,2.5749,5.8706,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-06-01,2.5823,5.5525,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-07-01,2.64,5.6298,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-08-01,2.6462,5.4022,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-09-01,2.6335,5.4859,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-10-01,2.6972,5.516,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-11-01,2.6231,5.732,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1963-12-01,2.77,5.5065,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-01-01,2.7635,5.5683,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-02-01,2.7511,5.4098,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-03-01,2.75,5.4323,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-04-01,2.8654,5.3471,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-05-01,2.8606,5.1284,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-06-01,2.9433,5.2224,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-07-01,3.0813,4.942,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-08-01,3.0082,4.9988,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-09-01,3.0694,5.0648,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-10-01,3.0686,5.0827,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-11-01,3.2059,4.8454,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1964-12-01,3.1981,4.9697,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-01-01,3.1936,4.8553,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-02-01,3.3165,5.0503,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-03-01,3.38,4.7465,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-04-01,3.4346,4.8432,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-05-01,3.5579,4.6088,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-06-01,3.5605,4.5517,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-07-01,3.5439,4.4154,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-08-01,3.6848,4.361,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-09-01,3.8246,4.3167,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-10-01,3.941,4.1997,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-11-01,4.2105,4.1085,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1965-12-01,4.2605,4.0363,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-01-01,4.3217,3.9741,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-02-01,4.4018,3.7623,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-03-01,4.661,3.8455,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-04-01,4.4457,3.7537,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-05-01,4.5055,3.91,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-06-01,4.5597,3.7966,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-07-01,4.5544,3.7974,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-08-01,4.4701,3.8135,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-09-01,4.4037,3.6789,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-10-01,4.3955,3.672,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-11-01,4.3719,3.6157,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1966-12-01,4.3049,3.7995,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-01-01,4.3702,3.8727,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-02-01,4.3116,3.8094,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-03-01,4.1916,3.785,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-04-01,4.2322,3.7707,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-05-01,4.1673,3.8151,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-06-01,4.1405,3.8721,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-07-01,4.0656,3.8005,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-08-01,4.1812,3.7896,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-09-01,4.1116,3.8015,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-10-01,4.2194,4.0195,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-11-01,4.1556,3.9212,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1967-12-01,4.2034,3.845,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-01-01,4.3173,3.7098,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-02-01,4.2175,3.8361,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-03-01,4.2799,3.6764,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-04-01,4.4069,3.4611,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-05-01,4.3747,3.4751,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-06-01,4.3596,3.7133,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-07-01,4.4944,3.6508,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-08-01,4.5669,3.5122,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-09-01,4.6276,3.4061,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-10-01,4.8778,3.4076,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-11-01,4.8595,3.4276,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1968-12-01,4.7811,3.3789,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-01-01,4.9661,3.4179,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-02-01,4.9353,3.3642,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-03-01,4.994,3.3867,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-04-01,4.9815,3.4354,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-05-01,4.9912,3.386,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-06-01,4.832,3.4896,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-07-01,4.7623,3.5483,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-08-01,4.6843,3.5213,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-09-01,4.9196,3.7397,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-10-01,4.846,3.7414,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-11-01,4.7289,3.5087,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1969-12-01,4.5933,3.5333,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-01-01,4.3294,3.9046,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-02-01,4.3204,4.2032,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-03-01,4.0599,4.4062,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-04-01,3.9278,4.5898,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-05-01,3.697,4.7513,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-06-01,3.6363,4.9355,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-07-01,3.4974,5.0361,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-08-01,3.438,5.1351,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-09-01,3.3747,5.3717,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-10-01,3.1815,5.513,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-11-01,3.1712,5.8625,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1970-12-01,3.1665,6.0667,Authors' file (Petrosky-Nadeau & Zhang 2021),1959–1970: Stable Beveridge curve
+1971-01-01,3.0405,5.9463,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-02-01,3.1093,5.8646,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-03-01,3.1103,5.9671,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-04-01,3.0966,5.9074,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-05-01,3.149,5.9381,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-06-01,3.2846,5.9124,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-07-01,3.2007,5.9699,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-08-01,3.2471,6.0633,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-09-01,3.1859,5.9506,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-10-01,3.2395,5.837,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-11-01,3.2758,6.0392,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1971-12-01,3.2694,6.0193,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-01-01,3.4304,5.8375,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-02-01,3.4862,5.7278,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-03-01,3.5785,5.8168,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-04-01,3.5784,5.7254,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-05-01,3.6855,5.6699,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-06-01,3.6771,5.6582,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-07-01,3.7861,5.6379,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-08-01,3.8842,5.6435,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-09-01,3.9469,5.5486,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-10-01,4.1139,5.572,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-11-01,4.1662,5.2539,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1972-12-01,4.5475,5.1658,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-01-01,4.6854,4.9447,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-02-01,4.6389,5.0383,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-03-01,4.6138,4.9456,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-04-01,4.5487,5.0091,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-05-01,4.607,4.8653,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-06-01,4.5776,4.8722,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-07-01,4.6863,4.8045,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-08-01,4.5796,4.8096,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-09-01,4.5072,4.842,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-10-01,4.548,4.5978,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-11-01,4.5187,4.8459,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1973-12-01,4.345,4.9389,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-01-01,4.2755,5.0922,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-02-01,4.2075,5.1713,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-03-01,4.2089,5.0671,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-04-01,4.3261,5.0588,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-05-01,4.2569,5.1367,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-06-01,4.1355,5.3631,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-07-01,4.0117,5.4906,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-08-01,3.9097,5.4552,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-09-01,3.7294,5.8786,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-10-01,3.4581,5.9696,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-11-01,3.1794,6.6188,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1974-12-01,2.9095,7.1524,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-01-01,2.7376,8.0545,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-02-01,2.6941,8.1055,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-03-01,2.6292,8.5633,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-04-01,2.6226,8.7902,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-05-01,2.6091,8.9824,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-06-01,2.7779,8.7844,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-07-01,2.8179,8.6438,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-08-01,2.7606,8.4195,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-09-01,2.8656,8.4106,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-10-01,2.8636,8.3773,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-11-01,2.9702,8.2695,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1975-12-01,2.9652,8.2026,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-01-01,3.0015,7.936,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-02-01,3.1573,7.7117,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-03-01,3.2026,7.5933,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-04-01,3.1326,7.6557,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-05-01,3.2337,7.3586,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-06-01,3.2324,7.6362,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-07-01,3.209,7.755,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-08-01,3.2038,7.7713,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-09-01,3.1582,7.6435,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-10-01,3.205,7.6832,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-11-01,3.2897,7.8352,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1976-12-01,3.3892,7.7505,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-01-01,3.4969,7.4891,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-02-01,3.4763,7.6116,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-03-01,3.5665,7.4474,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-04-01,3.6604,7.1789,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-05-01,3.7493,7.0045,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-06-01,3.7835,7.1993,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-07-01,3.8915,6.904,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-08-01,3.9744,6.9692,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-09-01,3.9206,6.7881,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-10-01,4.1067,6.7755,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-11-01,4.2248,6.776,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1977-12-01,4.3776,6.3548,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-01-01,4.361,6.4328,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-02-01,4.4121,6.2656,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-03-01,4.4999,6.2685,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-04-01,4.7739,6.0842,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-05-01,4.7097,6.013,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-06-01,4.7367,5.8884,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-07-01,4.6866,6.1612,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-08-01,4.779,5.9311,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-09-01,4.8144,5.9585,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-10-01,4.9951,5.7693,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-11-01,4.9236,5.868,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1978-12-01,4.96,5.9995,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-01-01,4.9001,5.8708,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-02-01,4.7836,5.9071,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-03-01,4.7796,5.841,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-04-01,4.9907,5.8259,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-05-01,4.9428,5.6062,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-06-01,4.8252,5.6949,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-07-01,4.8084,5.7104,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-08-01,4.8517,6.0135,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-09-01,4.9739,5.8656,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-10-01,5.0132,5.9565,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-11-01,4.7244,5.8954,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1979-12-01,4.6575,5.9525,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-01-01,4.5504,6.2715,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-02-01,4.4041,6.2813,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-03-01,4.3677,6.3218,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-04-01,3.8457,6.903,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-05-01,3.553,7.4666,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-06-01,3.6048,7.5838,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-07-01,3.592,7.8043,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-08-01,3.6405,7.7317,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-09-01,3.7808,7.4894,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-10-01,3.77,7.5304,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-11-01,3.9037,7.4585,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1980-12-01,3.7719,7.1894,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-01-01,3.702,7.4713,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-02-01,3.7408,7.438,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-03-01,3.7301,7.3531,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-04-01,3.7174,7.2242,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-05-01,3.6615,7.4838,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-06-01,3.6894,7.4708,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-07-01,3.684,7.2433,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-08-01,3.6323,7.3911,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-09-01,3.4621,7.5997,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-10-01,3.2555,7.9304,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-11-01,3.2034,8.2656,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1981-12-01,3.0752,8.5087,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-01-01,3.0702,8.6141,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-02-01,2.9226,8.8657,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-03-01,2.8287,9.031,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-04-01,2.7312,9.328,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-05-01,2.6703,9.3571,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-06-01,2.5431,9.573,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-07-01,2.4011,9.8322,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-08-01,2.3522,9.8458,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-09-01,2.2123,10.1309,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-10-01,2.2119,10.4105,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-11-01,2.2508,10.7501,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1982-12-01,2.2951,10.8486,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-01-01,2.3483,10.4196,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-02-01,2.3496,10.4353,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-03-01,2.441,10.3159,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-04-01,2.4808,10.1671,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-05-01,2.7071,10.0672,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-06-01,2.6809,10.0519,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-07-01,2.8628,9.4384,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-08-01,2.8952,9.4653,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-09-01,2.9825,9.156,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-10-01,3.2157,8.8335,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-11-01,3.2516,8.464,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1983-12-01,3.3823,8.307,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-01-01,3.4749,8.0279,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-02-01,3.5956,7.8062,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-03-01,3.5925,7.7595,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-04-01,3.757,7.7473,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-05-01,3.7828,7.4405,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-06-01,3.8211,7.2274,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-07-01,3.9037,7.4904,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-08-01,3.7817,7.4937,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-09-01,3.8637,7.3487,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-10-01,3.902,7.3505,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-11-01,3.8531,7.1805,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1984-12-01,3.9702,7.2944,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-01-01,3.878,7.3419,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-02-01,3.9165,7.2435,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-03-01,3.9878,7.2307,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-04-01,3.9443,7.279,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-05-01,3.991,7.2045,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-06-01,4.0004,7.3588,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-07-01,3.9447,7.3821,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-08-01,3.9891,7.109,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-09-01,4.0111,7.1162,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-10-01,3.9597,7.1445,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-11-01,4.0031,6.9988,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1985-12-01,3.8667,6.9942,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-01-01,3.8987,6.6806,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-02-01,3.892,7.1884,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-03-01,3.8808,7.1515,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-04-01,3.8776,7.1295,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-05-01,3.8281,7.1804,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-06-01,3.8947,7.205,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-07-01,3.8509,7.0423,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-08-01,3.8925,6.8853,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-09-01,3.9267,7.0189,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-10-01,3.9227,6.9552,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-11-01,4.0874,6.8775,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1986-12-01,3.8774,6.6461,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-01-01,3.8277,6.6406,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-02-01,3.9867,6.6025,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-03-01,4.1494,6.5918,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-04-01,4.0633,6.32,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-05-01,4.1239,6.3112,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-06-01,4.1782,6.1833,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-07-01,4.1692,6.0616,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-08-01,4.321,6.0348,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-09-01,4.2904,5.9178,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-10-01,4.3141,5.9971,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-11-01,4.396,5.8362,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1987-12-01,4.1821,5.7451,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-01-01,4.2151,5.7478,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-02-01,4.2086,5.7191,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-03-01,4.2997,5.6867,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-04-01,4.2053,5.4441,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-05-01,4.3354,5.5992,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-06-01,4.1976,5.3889,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-07-01,4.2731,5.4288,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-08-01,4.257,5.6033,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-09-01,4.0989,5.4149,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-10-01,4.2542,5.3745,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-11-01,4.1578,5.3304,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1988-12-01,4.2398,5.3155,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-01-01,4.2134,5.4153,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-02-01,4.1815,5.1643,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-03-01,4.0161,5.0354,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-04-01,4.167,5.2345,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-05-01,3.9676,5.163,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-06-01,3.8703,5.3042,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-07-01,3.8712,5.2393,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-08-01,3.8247,5.2438,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-09-01,3.8316,5.3169,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-10-01,3.9038,5.3377,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-11-01,3.7702,5.3957,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1989-12-01,3.8547,5.3551,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-01-01,3.8535,5.3658,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-02-01,3.6585,5.2907,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-03-01,3.5763,5.2448,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-04-01,3.5807,5.4095,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-05-01,3.4149,5.3553,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-06-01,3.4236,5.2479,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-07-01,3.3795,5.5054,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-08-01,3.2536,5.7052,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-09-01,3.2164,5.8526,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-10-01,2.9757,5.9201,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-11-01,2.8153,6.1585,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1990-12-01,2.8137,6.2636,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-01-01,2.6591,6.3634,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-02-01,2.5388,6.5585,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-03-01,2.4948,6.8014,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-04-01,2.4887,6.6686,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-05-01,2.4168,6.9237,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-06-01,2.5325,6.8803,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-07-01,2.4172,6.806,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-08-01,2.3776,6.8696,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-09-01,2.4472,6.8867,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-10-01,2.3289,6.9819,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-11-01,2.3673,7.0489,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1991-12-01,2.368,7.2617,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-01-01,2.3176,7.2945,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-02-01,2.3972,7.432,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-03-01,2.5072,7.4136,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-04-01,2.3853,7.3646,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-05-01,2.4581,7.6054,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-06-01,2.4516,7.8157,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-07-01,2.3719,7.6616,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-08-01,2.4487,7.6097,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-09-01,2.4119,7.6116,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-10-01,2.4209,7.3407,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-11-01,2.5687,7.447,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1992-12-01,2.5276,7.4342,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-01-01,2.5696,7.2625,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-02-01,2.6073,7.1486,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-03-01,2.5656,7.0421,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-04-01,2.5659,7.0849,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-05-01,2.6297,7.0778,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-06-01,2.5881,7.0481,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-07-01,2.627,6.9012,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-08-01,2.7382,6.7606,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-09-01,2.7457,6.741,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-10-01,2.8549,6.753,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-11-01,2.8519,6.5854,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1993-12-01,2.8853,6.5237,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-01-01,2.9474,6.6082,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-02-01,3.0223,6.5685,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-03-01,3.0668,6.4954,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-04-01,3.0617,6.378,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-05-01,3.1726,6.0522,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-06-01,3.1014,6.0715,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-07-01,3.2522,6.0818,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-08-01,3.1226,6.043,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-09-01,3.1571,5.8849,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-10-01,3.3391,5.7931,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-11-01,3.2975,5.5917,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1994-12-01,3.4096,5.4793,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-01-01,3.3,5.5855,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-02-01,3.3046,5.44,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-03-01,3.2354,5.4145,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-04-01,3.2685,5.7659,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-05-01,3.0639,5.6351,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-06-01,3.1064,5.6287,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-07-01,3.2572,5.6875,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-08-01,3.2264,5.6553,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-09-01,3.2269,5.639,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-10-01,3.2704,5.5216,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-11-01,3.1649,5.5997,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1995-12-01,3.4459,5.6018,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-01-01,3.2577,5.6486,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-02-01,3.1802,5.5005,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-03-01,3.2605,5.4948,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-04-01,3.1854,5.5581,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-05-01,3.071,5.5534,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-06-01,3.3512,5.3068,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-07-01,3.1512,5.4638,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-08-01,3.1656,5.1338,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-09-01,3.3201,5.1883,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-10-01,3.1635,5.2112,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-11-01,3.4055,5.3597,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1996-12-01,3.374,5.3681,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-01-01,3.3366,5.2844,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-02-01,3.4663,5.2452,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-03-01,3.4254,5.1512,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-04-01,3.3939,5.0531,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-05-01,3.2048,4.8891,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-06-01,3.4909,4.9915,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-07-01,3.3769,4.8763,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-08-01,3.4251,4.8368,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-09-01,3.5956,4.8699,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-10-01,3.5296,4.7236,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-11-01,3.7347,4.6057,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1997-12-01,3.5019,4.7217,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-01-01,3.6383,4.645,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-02-01,3.7331,4.5992,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-03-01,3.7039,4.6795,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-04-01,3.7212,4.3318,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-05-01,3.7305,4.4019,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-06-01,3.6615,4.5193,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-07-01,3.6733,4.5491,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-08-01,3.7313,4.4915,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-09-01,3.5627,4.5558,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-10-01,3.5372,4.5415,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-11-01,3.7177,4.4081,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1998-12-01,3.6445,4.351,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-01-01,3.8618,4.2992,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-02-01,3.9237,4.3974,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-03-01,3.7799,4.1685,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-04-01,3.7498,4.3207,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-05-01,3.8074,4.1666,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-06-01,3.6493,4.2712,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-07-01,3.7086,4.3209,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-08-01,3.7286,4.187,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-09-01,3.6133,4.2364,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-10-01,3.7603,4.1339,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-11-01,3.7306,4.0821,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+1999-12-01,3.7919,4.0328,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-01-01,3.9327,4.0122,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-02-01,3.9946,4.1121,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-03-01,3.9309,4.025,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-04-01,3.946,3.8396,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-05-01,3.7123,4.0439,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-06-01,3.6406,3.9631,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-07-01,3.7173,4.0393,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-08-01,3.5073,4.107,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-09-01,3.6221,3.9469,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-10-01,3.5977,3.8802,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-11-01,3.4746,3.9444,Authors' file (Petrosky-Nadeau & Zhang 2021),1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2000-12-01,3.6922,3.933,"FRED (my download, 25 Dec 2026)",1971–2000: “Grand Gender Convergence” and aging of baby boomers
+2001-01-01,3.7945,4.1885,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-02-01,3.6966,4.2373,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-03-01,3.4629,4.2668,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-04-01,3.3668,4.3679,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-05-01,3.2339,4.3442,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-06-01,3.1911,4.523,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-07-01,3.255,4.5825,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-08-01,2.9578,4.9147,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-09-01,2.997,4.9601,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-10-01,2.7427,5.3399,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-11-01,2.798,5.5484,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2001-12-01,2.7306,5.7226,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-01-01,2.749,5.6866,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-02-01,2.5609,5.6791,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-03-01,2.6888,5.7475,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-04-01,2.5886,5.9416,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-05-01,2.5781,5.7949,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-06-01,2.5446,5.796,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-07-01,2.5136,5.7941,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-08-01,2.6227,5.7265,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-09-01,2.4671,5.6688,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-10-01,2.5944,5.7166,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-11-01,2.6198,5.8742,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2002-12-01,2.3714,5.9559,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-01-01,2.5676,5.8381,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-02-01,2.4157,5.8987,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-03-01,2.3242,5.8813,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-04-01,2.3319,6.0366,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-05-01,2.4639,6.114,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-06-01,2.5379,6.301,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-07-01,2.2386,6.1515,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-08-01,2.3923,6.0746,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-09-01,2.3181,6.0882,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-10-01,2.4711,5.9516,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-11-01,2.4842,5.834,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2003-12-01,2.5477,5.6683,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-01-01,2.5518,5.7,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-02-01,2.6289,5.5668,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-03-01,2.6176,5.7784,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-04-01,2.6022,5.5635,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-05-01,2.7399,5.5839,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-06-01,2.4695,5.6192,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-07-01,2.8113,5.5088,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-08-01,2.6137,5.4146,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-09-01,2.8114,5.3773,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-10-01,2.8914,5.4543,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-11-01,2.5534,5.3536,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2004-12-01,2.9802,5.3587,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-01-01,2.7851,5.2584,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-02-01,2.8942,5.3787,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-03-01,2.9476,5.2139,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-04-01,3.0208,5.1516,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-05-01,2.7617,5.1259,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-06-01,2.9433,5.0416,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-07-01,3.0717,4.9561,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-08-01,2.9875,4.9039,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-09-01,3.1331,5.0369,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-10-01,3.0139,4.9686,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-11-01,3.0507,5.0418,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2005-12-01,3.0708,4.8517,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-01-01,3.1447,4.7026,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-02-01,3.088,4.769,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-03-01,3.3615,4.6893,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-04-01,3.3972,4.719,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-05-01,3.1717,4.6204,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-06-01,3.2735,4.6256,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-07-01,3.118,4.7398,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-08-01,3.3309,4.6739,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-09-01,3.3462,4.5146,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-10-01,3.246,4.4245,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-11-01,3.2779,4.509,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2006-12-01,3.2565,4.4274,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-01-01,3.3487,4.6466,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-02-01,3.3031,4.528,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-03-01,3.4761,4.3979,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-04-01,3.2897,4.4937,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-05-01,3.2647,4.4318,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-06-01,3.3996,4.5602,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-07-01,3.2235,4.6709,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-08-01,3.1889,4.6265,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-09-01,3.2588,4.6736,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-10-01,3.2462,4.7244,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-11-01,3.2504,4.7063,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2007-12-01,3.1797,4.9669,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-01-01,3.2332,4.9882,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-02-01,3.0005,4.8792,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-03-01,2.9652,5.0823,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-04-01,2.84,4.9665,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-05-01,2.9526,5.4406,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-06-01,2.7061,5.5569,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-07-01,2.6542,5.7856,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-08-01,2.6078,6.1032,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-09-01,2.3017,6.1422,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-10-01,2.4179,6.5046,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-11-01,2.3283,6.8146,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2008-12-01,2.2798,7.2975,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-01-01,2.0012,7.8192,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-02-01,2.1031,8.3462,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-03-01,1.8766,8.7107,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-04-01,1.7112,8.9658,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-05-01,1.902,9.3695,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-06-01,1.8748,9.5058,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-07-01,1.6795,9.4504,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-08-01,1.7604,9.6003,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-09-01,1.8737,9.7571,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-10-01,1.8163,9.9828,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-11-01,1.8882,9.8903,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2009-12-01,1.9399,9.8608,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-01-01,2.1389,9.803,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-02-01,2.014,9.8332,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-03-01,2.0212,9.8744,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-04-01,2.3658,9.9113,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-05-01,2.236,9.6365,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-06-01,2.1011,9.4222,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-07-01,2.3087,9.4423,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-08-01,2.2479,9.5064,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-09-01,2.1897,9.4684,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-10-01,2.4168,9.4484,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-11-01,2.397,9.7849,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2010-12-01,2.284,9.3381,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-01-01,2.3174,9.1431,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-02-01,2.4024,9.0201,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-03-01,2.4237,8.9564,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-04-01,2.4167,9.09,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-05-01,2.3569,9.0273,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-06-01,2.552,9.1049,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-07-01,2.6715,8.9785,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-08-01,2.4577,8.9867,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-09-01,2.7726,9.0494,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-10-01,2.6577,8.8295,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-11-01,2.6164,8.6305,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2011-12-01,2.7573,8.5022,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-01-01,2.8501,8.2892,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-02-01,2.637,8.284,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-03-01,2.889,8.2152,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-04-01,2.7562,8.1827,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-05-01,2.7837,8.1748,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-06-01,2.8356,8.184,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-07-01,2.7086,8.1679,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-08-01,2.7572,8.0581,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-09-01,2.8049,7.8081,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-10-01,2.7267,7.7941,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-11-01,2.7959,7.7283,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2012-12-01,2.8552,7.9022,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-01-01,2.8187,8.0064,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-02-01,2.8692,7.6942,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-03-01,2.9163,7.541,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-04-01,2.8514,7.5679,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-05-01,2.9556,7.4928,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-06-01,2.9552,7.5448,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-07-01,2.7695,7.2848,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-08-01,2.9027,7.2485,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-09-01,2.9287,7.2389,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-10-01,2.9888,7.1997,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-11-01,2.9123,6.9475,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2013-12-01,2.9125,6.7044,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-01-01,2.9127,6.567,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-02-01,3.0777,6.656,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-03-01,3.082,6.6527,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-04-01,3.196,6.2445,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-05-01,3.3136,6.3327,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-06-01,3.4638,6.0755,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-07-01,3.3672,6.1587,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-08-01,3.6987,6.1481,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-09-01,3.4012,5.9357,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-10-01,3.4611,5.7475,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-11-01,3.3416,5.8085,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2014-12-01,3.5259,5.576,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-01-01,3.6625,5.6582,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-02-01,3.7363,5.4895,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-03-01,3.5652,5.4359,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-04-01,3.8135,5.4438,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-05-01,3.7818,5.6035,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-06-01,3.5711,5.2508,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-07-01,4.0906,5.202,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-08-01,3.7041,5.0849,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-09-01,3.7141,5.0449,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-10-01,3.8914,5.0405,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-11-01,3.8434,5.0806,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2015-12-01,3.9249,5.0033,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-01-01,4.0289,4.8187,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-02-01,3.8679,4.855,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-03-01,4.0917,5.0013,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-04-01,3.8775,5.0691,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-05-01,3.8596,4.8191,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-06-01,3.8308,4.8715,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-07-01,3.9619,4.7998,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-08-01,3.7762,4.8784,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-09-01,3.8903,4.9795,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-10-01,3.7111,4.894,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-11-01,3.9503,4.7352,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2016-12-01,3.94,4.7101,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-01-01,3.7138,4.6786,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-02-01,3.9026,4.6159,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-03-01,3.8285,4.4168,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-04-01,4.0002,4.4211,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-05-01,3.8277,4.3731,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-06-01,4.1239,4.2905,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-07-01,4.0769,4.2951,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-08-01,4.0967,4.4101,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-09-01,4.1219,4.2534,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-10-01,4.173,4.1794,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-11-01,4.0815,4.2185,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2017-12-01,4.1181,4.1312,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-01-01,4.2915,4.0326,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-02-01,4.2379,4.0679,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-03-01,4.3959,4.0028,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-04-01,4.4283,3.9927,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-05-01,4.5044,3.8283,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-06-01,4.629,3.9745,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-07-01,4.6028,3.816,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-08-01,4.6062,3.808,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-09-01,4.7273,3.7468,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-10-01,4.6572,3.8198,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-11-01,4.8305,3.7553,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2018-12-01,4.761,3.9147,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-01-01,4.7613,3.9733,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-02-01,4.4968,3.7644,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-03-01,4.6424,3.8072,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-04-01,4.6065,3.6664,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-05-01,4.6076,3.6436,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-06-01,4.5522,3.6374,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-07-01,4.4576,3.705,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-08-01,4.5331,3.63,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-09-01,4.4949,3.506,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-10-01,4.5915,3.5708,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-11-01,4.3442,3.5673,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2019-12-01,4.2267,3.5538,"FRED (my download, 25 Dec 2026)",2001–2019: Great Recession and match efficiency
+2020-01-01,4.4761,3.5705,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-02-01,4.374,3.498,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-03-01,3.7592,4.4329,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-04-01,3.411,14.772,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-05-01,4.0475,13.2377,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-06-01,4.2622,11.0329,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-07-01,4.4792,10.2116,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-08-01,4.366,8.3762,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-09-01,4.391,7.8377,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-10-01,4.5545,6.8769,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-11-01,4.5603,6.6576,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2020-12-01,4.5359,6.7001,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-01-01,4.7739,6.4093,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-02-01,5.1763,6.2484,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-03-01,5.5647,6.0908,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-04-01,6.0715,6.066,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-05-01,6.4211,5.7585,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-06-01,6.6089,5.8814,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-07-01,6.9625,5.4048,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-08-01,6.8729,5.1193,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-09-01,6.8308,4.7134,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-10-01,7.0321,4.4931,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-11-01,6.9807,4.1475,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2021-12-01,7.1404,3.9473,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-01-01,6.9534,3.9929,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-02-01,7.1978,3.856,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-03-01,7.5182,3.6726,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-04-01,7.2551,3.6589,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-05-01,7.0568,3.6375,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-06-01,6.895,3.642,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-07-01,7.0308,3.5167,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-08-01,6.1742,3.5888,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-09-01,6.5701,3.4923,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-10-01,6.3552,3.6138,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-11-01,6.4486,3.5997,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2022-12-01,6.5975,3.504,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-01-01,6.2498,3.4771,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-02-01,5.9767,3.597,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-03-01,5.859,3.5145,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-04-01,6.0275,3.448,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-05-01,5.6768,3.6454,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-06-01,5.5616,3.5847,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-07-01,5.2562,3.5431,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-08-01,5.591,3.7405,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-09-01,5.5886,3.7406,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-10-01,5.1951,3.8548,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-11-01,5.2037,3.704,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2023-12-01,5.1519,3.781,"FRED (my download, 25 Dec 2026)",2020–2023: Pandemic-related factors
+2024-01-01,5.065,3.6908,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-02-01,5.0942,3.8706,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-03-01,4.9532,3.8819,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-04-01,4.5614,3.8625,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-05-01,4.7052,3.9492,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-06-01,4.4915,4.095,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-07-01,4.4959,4.2151,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-08-01,4.5499,4.1919,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-09-01,4.2116,4.0608,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-10-01,4.4634,4.1278,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-11-01,4.5676,4.2134,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2024-12-01,4.4049,4.1067,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-01-01,4.4846,4.0218,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-02-01,4.3745,4.168,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-03-01,4.2049,4.1795,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-04-01,4.2867,4.1829,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-05-01,4.4087,4.2512,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-06-01,4.3481,4.1402,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-07-01,4.28,4.2673,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-08-01,4.1834,4.3221,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-09-01,4.326,4.4406,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-11-01,4.1417,4.5359,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2025-12-01,3.9701,4.3751,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-01-01,4.3659,4.3223,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-02-01,4.1861,4.4409,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-03-01,4.1604,4.2561,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-04-01,4.5588,4.3372,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-05-01,4.5295,4.2963,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-06-01,4.3246,4.1888,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-07-01,4.4129,4.09,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-08-01,4.3246,4.1413,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-09-01,4.5169,4.1753,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
+2026-10-01,4.6354,4.141,"FRED (my download, 25 Dec 2026)",2024–2026: Extension (this replication)
